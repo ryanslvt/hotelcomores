@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- ============================================================
+       COMORES RESORT DÉMO — Template vitrine hôtel
+       Développé pour convaincre les hôteliers comoriens
+       de moderniser leur présence en ligne.
+       Adapte librement : textes, couleurs, images, tarifs.
+  ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Comores Resort Démo — Vivez un séjour inoubliable au cœur de l'archipel des Comores. Chambres, bungalows et suites avec vue océan." />
+  <title>Comores Resort Démo | [NOM DE VOTRE HÔTEL]</title>
+
+  <!-- Google Fonts : Cormorant Garamond (titre luxe) + Jost (corps moderne) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Feuille de style principale -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       BARRE DE NAVIGATION FIXE
+       Logo | Drapeau | Liens | Bouton CTA
+  ============================================================ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+
+      <!-- Logo générique — remplace par ton logo PNG/SVG -->
+      <a href="#accueil" class="nav__logo">
+        <span class="nav__logo-icon">🌴</span>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">Comores Resort</span>
+          <span class="nav__logo-sub">Démo</span>
+        </div>
+      </a>
+
+      <!-- Drapeau Union des Comores (SVG inline simplifié) -->
+      <!-- Le vrai drapeau : fond vert, triangle blanc-jaune-rouge-bleu, croissant et 4 étoiles -->
+      <div class="nav__flag" title="Union des Comores" aria-label="Drapeau de l'Union des Comores">
+        <svg class="flag-svg" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+          <!-- Bandes horizontales -->
+          <rect width="30" height="5"   y="0"  fill="#FFEC00"/><!-- Jaune — Anjouan -->
+          <rect width="30" height="5"   y="5"  fill="#FFFFFF"/><!-- Blanc — Mohéli  -->
+          <rect width="30" height="5"   y="10" fill="#FF0000"/><!-- Rouge — Grande Comore -->
+          <rect width="30" height="5"   y="15" fill="#3A75C4"/><!-- Bleu   — Mayotte  -->
+          <!-- Triangle vert à gauche -->
+          <polygon points="0,0 12,10 0,20" fill="#009A44"/>
+          <!-- Croissant blanc -->
+          <circle cx="5.5" cy="10" r="2.8" fill="white"/>
+          <circle cx="6.5" cy="10" r="2.2" fill="#009A44"/>
+          <!-- 4 étoiles blanches sur le triangle -->
+          <text x="3.2" y="5.5"  font-size="2.5" fill="white" text-anchor="middle">★</text>
+          <text x="3.2" y="9.5"  font-size="2.5" fill="white" text-anchor="middle">★</text>
+          <text x="3.2" y="13.5" font-size="2.5" fill="white" text-anchor="middle">★</text>
+          <text x="3.2" y="17.5" font-size="2.5" fill="white" text-anchor="middle">★</text>
+        </svg>
+        <span class="flag-label">Comores</span>
+      </div>
+
+      <!-- Menu principal (desktop) -->
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#accueil"   class="nav__link">Accueil</a></li>
+        <li><a href="#chambres" class="nav__link">Nos Chambres</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#decouvrir" class="nav__link">Découvrir l'Île</a></li>
+        <li><a href="#contact"  class="nav__link">Contact</a></li>
+      </ul>
+
+      <!-- Bouton CTA principal -->
+      <a href="#contact" class="btn btn--primary nav__cta">
+        Vérifier la Disponibilité
+      </a>
+
+      <!-- Bouton hamburger (mobile) -->
+      <button class="nav__hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION HERO — L'effet "Waooh"
+         Plein écran, image de fond, titre percutant
+    ============================================================ -->
+    <section class="hero" id="accueil">
+
+      <!-- Image de fond (placeholder Unsplash — remplace par ta vraie photo) -->
+      <div class="hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=1600&q=80"
+          alt="Plage tropicale aux Comores"
+          class="hero__img"
+          loading="eager"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <!-- Contenu textuel du Hero -->
+      <div class="hero__content container">
+        <!-- Badge îles des Comores -->
+        <div class="hero__badge">
+          <span class="hero__badge-dot dot--yellow"></span>
+          <span class="hero__badge-dot dot--white"></span>
+          <span class="hero__badge-dot dot--red"></span>
+          <span class="hero__badge-dot dot--blue"></span>
+          <span>Archipel des Comores • Océan Indien</span>
+        </div>
+
+        <h1 class="hero__title">
+          Un séjour inoubliable<br/>
+          <em>au cœur de l'archipel</em>
+        </h1>
+
+        <p class="hero__subtitle">
+          Découvrez un havre de paix alliant confort moderne,<br class="br-desktop"/>
+          hospitalité comorienne et paysages préservés.
+        </p>
+
+        <!-- Boutons d'action du Hero -->
+        <div class="hero__actions">
+          <a href="#chambres" class="btn btn--primary btn--lg">
+            Découvrir nos Chambres
+          </a>
+          <!-- ⚠ Remplace le numéro WhatsApp ci-dessous par le vrai numéro -->
+          <a
+            href="https://wa.me/2697000000?text=Bonjour%2C%20je%20souhaiterais%20connaître%20vos%20disponibilités%20pour%20un%20séjour%20aux%20Comores."
+            class="btn btn--whatsapp btn--lg"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <!-- Icône WhatsApp SVG inline -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Réserver via WhatsApp
+          </a>
+        </div>
+
+        <!-- Indicateurs de confiance rapides -->
+        <div class="hero__trust">
+          <div class="trust-item">
+            <span class="trust-icon">✓</span>
+            <span>Réservation instantanée</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">✓</span>
+            <span>Prix transparents</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">✓</span>
+            <span>Réponse sous 2h</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flèche de scroll -->
+      <a href="#chambres" class="hero__scroll" aria-label="Défiler vers les chambres">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+
+    </section>
+
+
+    <!-- ============================================================
+         SECTION CHAMBRES & SUITES
+         3 cartes avec tarifs KMF + EUR et bouton WhatsApp
+    ============================================================ -->
+    <section class="rooms" id="chambres">
+      <div class="container">
+
+        <!-- En-tête de section -->
+        <div class="section-header">
+          <span class="section-label">Hébergements</span>
+          <h2 class="section-title">Nos Chambres & Suites</h2>
+          <p class="section-desc">
+            Du voyageur d'affaires à Moroni à la famille de la diaspora en vacances —<br class="br-desktop"/>
+            nous avons la chambre idéale pour chaque séjour.
+          </p>
+        </div>
+
+        <!-- Grille de 3 cartes chambres -->
+        <div class="rooms__grid">
+
+          <!-- ─── CARTE 1 : Chambre Standard ─── -->
+          <article class="room-card" data-aos="fade-up">
+            <!-- Image de la chambre (remplace l'URL par ta photo) -->
+            <div class="room-card__img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=75"
+                alt="Chambre Standard Double"
+                class="room-card__img"
+                loading="lazy"
+              />
+              <span class="room-card__badge">Idéal Affaires</span>
+            </div>
+
+            <div class="room-card__body">
+              <h3 class="room-card__title">Chambre Standard / Double</h3>
+              <p class="room-card__desc">
+                Confort et praticité pour vos déplacements professionnels à Moroni.
+                Climatisation, bureau de travail et connexion haut débit garantis.
+              </p>
+
+              <!-- Caractéristiques (icônes + texte) -->
+              <ul class="room-card__features">
+                <li><span class="feat-icon">🛏</span> Lit Double (160×200)</li>
+                <li><span class="feat-icon">❄️</span> Climatisation</li>
+                <li><span class="feat-icon">📶</span> Wifi Haut Débit</li>
+                <li><span class="feat-icon">☕</span> Petit-déjeuner inclus</li>
+                <li><span class="feat-icon">📺</span> TV Câble</li>
+                <li><span class="feat-icon">🚿</span> Salle de bain privée</li>
+              </ul>
+
+              <!-- Prix double devise KMF / EUR -->
+              <!-- ⚠ Modifie les tarifs selon tes offres réelles -->
+              <div class="room-card__price">
+                <div class="price-main">
+                  <span class="price-amount">25 000</span>
+                  <span class="price-currency">KMF</span>
+                  <span class="price-period">/ nuit</span>
+                </div>
+                <div class="price-secondary">≈ <strong>50 €</strong> / nuit</div>
+                <p class="price-note">Petit-déjeuner inclus · Sans frais cachés</p>
+              </div>
+
+              <!-- Bouton WhatsApp pour cette chambre -->
+              <a
+                href="https://wa.me/2697000000?text=Bonjour%20%5BNom%20de%20l'hôtel%5D%2C%20je%20souhaite%20réserver%20une%20Chambre%20Standard%2FDouble.%20Pouvez-vous%20me%20confirmer%20la%20disponibilité%20et%20le%20tarif%20?"
+                class="btn btn--whatsapp btn--full"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Réserver via WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- ─── CARTE 2 : Bungalow Vue Océan ─── (mise en avant) -->
+          <article class="room-card room-card--featured" data-aos="fade-up" data-aos-delay="100">
+            <div class="room-card__img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1439130490301-25e322d88054?w=600&q=75"
+                alt="Bungalow Vue Océan"
+                class="room-card__img"
+                loading="lazy"
+              />
+              <span class="room-card__badge room-card__badge--popular">⭐ Plus Populaire</span>
+            </div>
+
+            <div class="room-card__body">
+              <h3 class="room-card__title">Bungalow Vue Océan</h3>
+              <p class="room-card__desc">
+                Charme authentique comorien avec terrasse privée face à l'océan.
+                L'idéal pour les voyageurs en quête de dépaysement total.
+              </p>
+
+              <ul class="room-card__features">
+                <li><span class="feat-icon">🛏</span> Lit King Size (180×200)</li>
+                <li><span class="feat-icon">🌊</span> Terrasse privée vue mer</li>
+                <li><span class="feat-icon">❄️</span> Climatisation & ventilateur</li>
+                <li><span class="feat-icon">📶</span> Wifi Haut Débit</li>
+                <li><span class="feat-icon">🌴</span> Décoration locale artisanale</li>
+                <li><span class="feat-icon">☕</span> Petit-déjeuner inclus</li>
+              </ul>
+
+              <div class="room-card__price">
+                <div class="price-main">
+                  <span class="price-amount">45 000</span>
+                  <span class="price-currency">KMF</span>
+                  <span class="price-period">/ nuit</span>
+                </div>
+                <div class="price-secondary">≈ <strong>90 €</strong> / nuit</div>
+                <p class="price-note">Vue océan garantie · Sans frais cachés</p>
+              </div>
+
+              <a
+                href="https://wa.me/2697000000?text=Bonjour%20%5BNom%20de%20l'hôtel%5D%2C%20je%20souhaite%20réserver%20un%20Bungalow%20Vue%20Océan.%20Pouvez-vous%20confirmer%20la%20disponibilité%20?"
+                class="btn btn--whatsapp btn--full"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Réserver via WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- ─── CARTE 3 : Suite Premium ─── -->
+          <article class="room-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="room-card__img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=75"
+                alt="Suite Premium Familiale"
+                class="room-card__img"
+                loading="lazy"
+              />
+              <span class="room-card__badge room-card__badge--premium">Suite Premium</span>
+            </div>
+
+            <div class="room-card__body">
+              <h3 class="room-card__title">Suite Premium / Familiale</h3>
+              <p class="room-card__desc">
+                Espace, raffinement et prestations haut de gamme. Parfaite pour
+                la diaspora en vacances ou les familles souhaitant du grand confort.
+              </p>
+
+              <ul class="room-card__features">
+                <li><span class="feat-icon">🛏</span> 2 chambres (4–6 personnes)</li>
+                <li><span class="feat-icon">🛁</span> Baignoire + douche à l'italienne</li>
+                <li><span class="feat-icon">🍽️</span> Salon & coin repas privé</li>
+                <li><span class="feat-icon">📶</span> Wifi Fibra optique dédié</li>
+                <li><span class="feat-icon">🌴</span> Grande terrasse avec transats</li>
+                <li><span class="feat-icon">☕</span> Petit-déjeuner & mini-bar inclus</li>
+              </ul>
+
+              <div class="room-card__price">
+                <div class="price-main">
+                  <span class="price-amount">80 000</span>
+                  <span class="price-currency">KMF</span>
+                  <span class="price-period">/ nuit</span>
+                </div>
+                <div class="price-secondary">≈ <strong>160 €</strong> / nuit</div>
+                <p class="price-note">Jusqu'à 6 personnes · Tout inclus</p>
+              </div>
+
+              <a
+                href="https://wa.me/2697000000?text=Bonjour%20%5BNom%20de%20l'hôtel%5D%2C%20je%20souhaite%20réserver%20la%20Suite%20Premium%2FFamiliale.%20Merci%20de%20me%20donner%20les%20disponibilités."
+                class="btn btn--whatsapp btn--full"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Réserver via WhatsApp
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECTION SERVICES & EXPÉRIENCES
+         4 icônes avec textes courts
+    ============================================================ -->
+    <section class="services" id="services">
+      <div class="container">
+
+        <div class="section-header section-header--light">
+          <span class="section-label section-label--light">Prestations</span>
+          <h2 class="section-title section-title--light">Services & Expériences</h2>
+          <p class="section-desc section-desc--light">
+            Tout ce dont vous avez besoin pour un séjour sans souci aux Comores.
+          </p>
+        </div>
+
+        <!-- Grille des 4 services -->
+        <div class="services__grid">
+
+          <!-- Service 1 : Navette Aéroport -->
+          <div class="service-card" data-aos="fade-up">
+            <div class="service-card__icon-wrap">
+              <!-- Icône avion SVG -->
+              <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.5 8.91a16 16 0 006.29 6.29l1.27-.76a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/><path d="M2 2l20 20"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="6" x2="16" y2="10"/></svg>
+              <!-- Icône personnalisée avec emoji pour clarté visuelle -->
+              <span class="service-card__emoji">✈️</span>
+            </div>
+            <h3 class="service-card__title">Navette Aéroport</h3>
+            <p class="service-card__text">
+              Transfert aller-retour depuis l'aéroport d'Hahaya (AHA) à Moroni /
+              Iconi. Chauffeur à votre nom à l'arrivée.
+            </p>
+            <span class="service-card__tag">Inclus sur demande</span>
+          </div>
+
+          <!-- Service 2 : Restaurant Local -->
+          <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card__icon-wrap">
+              <span class="service-card__emoji">🍛</span>
+            </div>
+            <h3 class="service-card__title">Restaurant & Saveurs Locales</h3>
+            <p class="service-card__text">
+              Cuisine comorienne authentique : langouste grillée, biryani de Ngazidja,
+              mabawa et douceurs locales. Terrasse panoramique.
+            </p>
+            <span class="service-card__tag">Petit-déjeuner inclus</span>
+          </div>
+
+          <!-- Service 3 : Excursions guidées -->
+          <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-card__icon-wrap">
+              <span class="service-card__emoji">🌋</span>
+            </div>
+            <h3 class="service-card__title">Excursions Guidées</h3>
+            <p class="service-card__text">
+              Ascension du Karthala, plongée aux îlots, observation des tortues
+              marines de Mohéli. Guides locaux certifiés.
+            </p>
+            <span class="service-card__tag">Sur réservation</span>
+          </div>
+
+          <!-- Service 4 : Wifi Haut Débit -->
+          <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-card__icon-wrap">
+              <span class="service-card__emoji">📶</span>
+            </div>
+            <h3 class="service-card__title">Wifi Haut Débit</h3>
+            <p class="service-card__text">
+              Connexion fibre optique dans toutes les chambres et espaces communs.
+              Idéal pour le télétravail comme pour rester en contact avec sa famille.
+            </p>
+            <span class="service-card__tag">Gratuit & illimité</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECTION DÉCOUVRIR L'ÎLE
+         Galerie photo + description de l'archipel
+    ============================================================ -->
+    <section class="discover" id="decouvrir">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-label">L'Archipel</span>
+          <h2 class="section-title">Découvrir les Comores</h2>
+          <p class="section-desc">
+            Quatre îles, quatre caractères. La Grande Comore, Anjouan, Mohéli et Mayotte —
+            un écrin naturel préservé au cœur de l'Océan Indien.
+          </p>
+        </div>
+
+        <!-- Galerie photos des îles -->
+        <div class="discover__gallery">
+          <div class="gallery-item gallery-item--large" data-aos="fade-right">
+            <img src="https://images.unsplash.com/photo-1504214208698-ea1916a2195a?w=800&q=75" alt="Récif corallien Comores" loading="lazy" />
+            <div class="gallery-item__caption">
+              <h4>Récifs Coralliens</h4>
+              <p>Plongée & snorkeling d'exception</p>
+            </div>
+          </div>
+          <div class="gallery-item" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=600&q=75" alt="Plage de sable blanc Comores" loading="lazy" />
+            <div class="gallery-item__caption">
+              <h4>Plages Vierges</h4>
+              <p>Sable blanc immaculé</p>
+            </div>
+          </div>
+          <div class="gallery-item" data-aos="fade-left" data-aos-delay="100">
+            <img src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=600&q=75" alt="Village comorien" loading="lazy" />
+            <div class="gallery-item__caption">
+              <h4>Culture Authentique</h4>
+              <p>Villages & marchés locaux</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Blocs informatifs rapides -->
+        <div class="discover__facts">
+          <div class="fact-item">
+            <span class="fact-number">4</span>
+            <span class="fact-label">Îles à explorer</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-number">2 340m</span>
+            <span class="fact-label">Altitude du Karthala</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-number">27°C</span>
+            <span class="fact-label">Température moyenne de la mer</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-number">300+</span>
+            <span class="fact-label">Espèces marines à Mohéli</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECTION DIASPORA / RÉSERVATION À DISTANCE
+         Bloc rassurant pour clients internationaux
+    ============================================================ -->
+    <section class="diaspora">
+      <div class="container">
+        <div class="diaspora__inner">
+
+          <div class="diaspora__text" data-aos="fade-right">
+            <span class="section-label section-label--light">Pour la Diaspora & Visiteurs Internationaux</span>
+            <h2 class="diaspora__title">
+              Réservez votre séjour<br/>
+              <em>depuis l'autre bout du monde</em>
+            </h2>
+            <p class="diaspora__desc">
+              Vous rentrez aux Comores pour les vacances ou accompagnez de la famille ?
+              Notre processus de réservation est conçu pour être simple, même depuis la France,
+              les Émirats ou l'Océan Indien.
+            </p>
+
+            <!-- 3 étapes simples -->
+            <ol class="diaspora__steps">
+              <li class="step">
+                <span class="step__num">1</span>
+                <div>
+                  <strong>Choisissez votre chambre</strong>
+                  <span>Parcourez nos offres et sélectionnez la formule qui vous convient.</span>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step__num">2</span>
+                <div>
+                  <strong>Contactez-nous sur WhatsApp</strong>
+                  <span>Notre réception vous répond sous 2h, en français, en arabe ou en comorien.</span>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step__num">3</span>
+                <div>
+                  <strong>Bloquez votre séjour</strong>
+                  <span>Acompte simple, tarifs en KMF ou en euros. Annulation flexible.</span>
+                </div>
+              </li>
+            </ol>
+
+            <!-- Garanties -->
+            <div class="diaspora__guarantees">
+              <span class="guarantee">✅ Prix transparents, sans frais cachés</span>
+              <span class="guarantee">✅ Reçu de réservation par email</span>
+              <span class="guarantee">✅ Navette aéroport incluse</span>
+              <span class="guarantee">✅ Annulation flexible (48h avant)</span>
+            </div>
+          </div>
+
+          <!-- Image illustration -->
+          <div class="diaspora__visual" data-aos="fade-left">
+            <img
+              src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=700&q=75"
+              alt="Coucher de soleil aux Comores"
+              loading="lazy"
+            />
+            <!-- Carte flottante statistique -->
+            <div class="diaspora__floating-card">
+              <div class="floating-card__icon">💬</div>
+              <div>
+                <strong>Réponse garantie</strong>
+                <span>sous 2 heures</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SECTION CONTACT & CTA WHATSAPP
+         Formulaire simplifié + bouton WhatsApp principal
+    ============================================================ -->
+    <section class="contact" id="contact">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-label">Réservation</span>
+          <h2 class="section-title">Vérifier la Disponibilité</h2>
+          <p class="section-desc">
+            Remplissez ce formulaire ou contactez-nous directement sur WhatsApp.
+            Nous vous répondons sous 2 heures.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+
+          <!-- Formulaire de contact simplifié -->
+          <!-- ⚠ Connecte ce formulaire à ton service email (ex: Formspree, EmailJS) -->
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <div class="form-group">
+              <label for="name" class="form-label">Votre prénom & nom *</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="Ex : Ahmed Ben Ali"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="checkin" class="form-label">Date d'arrivée *</label>
+                <input
+                  type="date"
+                  id="checkin"
+                  name="checkin"
+                  class="form-input"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="checkout" class="form-label">Date de départ *</label>
+                <input
+                  type="date"
+                  id="checkout"
+                  name="checkout"
+                  class="form-input"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="roomtype" class="form-label">Type de chambre souhaité</label>
+              <select id="roomtype" name="roomtype" class="form-input form-select">
+                <option value="">— Sélectionner —</option>
+                <option value="standard">Chambre Standard / Double</option>
+                <option value="bungalow">Bungalow Vue Océan</option>
+                <option value="suite">Suite Premium / Familiale</option>
+                <option value="autre">Je ne sais pas encore</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message ou demandes spéciales</label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-input form-textarea"
+                rows="3"
+                placeholder="Ex : Nous arrivons par le vol Air Austral le 15 juillet, 2 adultes 2 enfants..."
+              ></textarea>
+            </div>
+
+            <!-- Bouton de soumission du formulaire -->
+            <button type="submit" class="btn btn--primary btn--full btn--lg">
+              Envoyer ma demande
+            </button>
+
+            <!-- Message de confirmation (affiché par JS) -->
+            <div class="form-success" id="formSuccess" role="alert" aria-live="polite">
+              ✅ Votre demande a été envoyée ! Nous vous répondons très bientôt.
+            </div>
+
+          </form>
+
+          <!-- Bloc coordonnées + WhatsApp -->
+          <div class="contact-info">
+
+            <!-- Gros bouton WhatsApp — élément le plus important de la page -->
+            <a
+              href="https://wa.me/2697000000?text=Bonjour%20%5BNom%20de%20l'hôtel%5D%2C%20je%20souhaiterais%20connaître%20vos%20disponibilités%20pour%20un%20séjour%20aux%20Comores.%20Pouvez-vous%20me%20conseiller%20?"
+              class="btn btn--whatsapp-hero"
+              target="_blank"
+              rel="noopener noreferrer"
+              id="whatsappMain"
+            >
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <div>
+                <strong>Discuter avec la Réception</strong>
+                <span>sur WhatsApp — Réponse sous 2h</span>
+              </div>
+            </a>
+
+            <!-- Coordonnées de l'hôtel -->
+            <!-- ⚠ Remplace par les vraies coordonnées -->
+            <div class="contact-info__details">
+
+              <div class="contact-detail">
+                <span class="contact-detail__icon">📍</span>
+                <div>
+                  <strong>Adresse</strong>
+                  <span>[Votre adresse], Moroni, Grande Comore — Union des Comores</span>
+                </div>
+              </div>
+
+              <div class="contact-detail">
+                <span class="contact-detail__icon">📞</span>
+                <div>
+                  <strong>Téléphone / WhatsApp</strong>
+                  <a href="tel:+2697000000">+269 70 00 000</a>
+                </div>
+              </div>
+
+              <div class="contact-detail">
+                <span class="contact-detail__icon">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:contact@votre-hotel.km">contact@votre-hotel.km</a>
+                </div>
+              </div>
+
+              <div class="contact-detail">
+                <span class="contact-detail__icon">🕐</span>
+                <div>
+                  <strong>Réception ouverte</strong>
+                  <span>24h/24 — 7j/7</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Réseaux sociaux -->
+            <div class="contact-info__social">
+              <p>Suivez-nous :</p>
+              <div class="social-links">
+                <!-- ⚠ Remplace les liens par les vrais profils -->
+                <a href="https://facebook.com" class="social-link social-link--fb" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                  Facebook
+                </a>
+                <a href="https://instagram.com" class="social-link social-link--ig" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  Instagram
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+       Marque, drapeau, liens, copyright
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer__top">
+
+        <!-- Logo & description -->
+        <div class="footer__brand">
+          <a href="#accueil" class="footer__logo">
+            <span>🌴</span>
+            <div>
+              <span class="footer__logo-name">Comores Resort Démo</span>
+              <span class="footer__logo-sub">[NOM DE VOTRE HÔTEL]</span>
+            </div>
+          </a>
+          <p class="footer__tagline">
+            Votre havre de paix au cœur de l'archipel des Comores.
+            Hospitalité comorienne, confort moderne, paysages inoubliables.
+          </p>
+          <!-- Drapeau dans le footer -->
+          <div class="footer__flag">
+            <svg class="flag-svg flag-svg--sm" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg">
+              <rect width="30" height="5" y="0"  fill="#FFEC00"/>
+              <rect width="30" height="5" y="5"  fill="#FFFFFF"/>
+              <rect width="30" height="5" y="10" fill="#FF0000"/>
+              <rect width="30" height="5" y="15" fill="#3A75C4"/>
+              <polygon points="0,0 12,10 0,20" fill="#009A44"/>
+              <circle cx="5.5" cy="10" r="2.8" fill="white"/>
+              <circle cx="6.5" cy="10" r="2.2" fill="#009A44"/>
+              <text x="3.2" y="5.5"  font-size="2.5" fill="white" text-anchor="middle">★</text>
+              <text x="3.2" y="9.5"  font-size="2.5" fill="white" text-anchor="middle">★</text>
+              <text x="3.2" y="13.5" font-size="2.5" fill="white" text-anchor="middle">★</text>
+              <text x="3.2" y="17.5" font-size="2.5" fill="white" text-anchor="middle">★</text>
+            </svg>
+            <span>Union des Comores — Udzima wa Komori</span>
+          </div>
+        </div>
+
+        <!-- Navigation footer -->
+        <nav class="footer__nav">
+          <h4 class="footer__nav-title">Navigation</h4>
+          <ul class="footer__nav-list">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#chambres">Nos Chambres</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#decouvrir">Découvrir l'Île</a></li>
+            <li><a href="#contact">Contact & Réservation</a></li>
+          </ul>
+        </nav>
+
+        <!-- Chambres footer -->
+        <nav class="footer__nav">
+          <h4 class="footer__nav-title">Hébergements</h4>
+          <ul class="footer__nav-list">
+            <li><a href="#chambres">Chambre Standard / Double</a></li>
+            <li><a href="#chambres">Bungalow Vue Océan</a></li>
+            <li><a href="#chambres">Suite Premium / Familiale</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact footer -->
+        <div class="footer__contact">
+          <h4 class="footer__nav-title">Contact Rapide</h4>
+          <p>📍 [Votre adresse], Moroni<br/>Grande Comore, Union des Comores</p>
+          <p>📞 <a href="tel:+2697000000">+269 70 00 000</a></p>
+          <p>✉️ <a href="mailto:contact@votre-hotel.km">contact@votre-hotel.km</a></p>
+          <!-- Bouton WhatsApp compact footer -->
+          <a
+            href="https://wa.me/2697000000?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20votre%20hôtel."
+            class="btn btn--whatsapp btn--sm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp Réception
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Barre de bas de footer -->
+      <div class="footer__bottom">
+        <p class="footer__copy">
+          © 2025 Comores Resort Démo. Template de démonstration pour hôteliers comoriens.
+          <br class="br-mobile"/>
+          Fait avec 💙 aux Comores — <em>Réalisé par [Votre Agence Web]</em>
+        </p>
+        <!-- Bande couleurs du drapeau en bas -->
+        <div class="footer__colors" aria-hidden="true">
+          <span class="fcolor fcolor--yellow" title="Anjouan"></span>
+          <span class="fcolor fcolor--white" title="Mohéli"></span>
+          <span class="fcolor fcolor--red" title="Grande Comore"></span>
+          <span class="fcolor fcolor--blue" title="Mayotte"></span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Bouton flottant WhatsApp (toujours visible) -->
+  <a
+    href="https://wa.me/2697000000?text=Bonjour%20%5BHôtel%5D%2C%20je%20souhaite%20des%20informations%20sur%20votre%20établissement."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contacter sur WhatsApp"
+    id="whatsappFloat"
+  >
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="whatsapp-float__tooltip">Réserver via WhatsApp</span>
+  </a>
+
+  <!-- Script principal -->
+  <script src="script.js"></script>
+</body>
+</html>
